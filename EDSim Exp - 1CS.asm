@@ -1,0 +1,16 @@
+ ORG 0000H
+
+MOV A, #64
+MOV B, #72
+MUL AB
+
+ADD A, #40
+MOV R0, A
+
+MOV A, B
+ADDC A, #00H
+MOV R1, A
+
+MOV A, R0
+
+END
